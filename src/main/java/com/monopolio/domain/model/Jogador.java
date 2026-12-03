@@ -72,11 +72,11 @@ public class Jogador {
     }
 
     public boolean isFalido() {
-        return estado instanceof EstadoFalido;
+        return estado.isFalido();
     }
 
     public boolean isEmDivida() {
-        return estado instanceof EstadoEmDivida;
+        return estado.isEmDivida();
     }
 
     public void creditar(double valor) {

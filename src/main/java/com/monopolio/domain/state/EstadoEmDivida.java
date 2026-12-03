@@ -26,4 +26,9 @@ public class EstadoEmDivida implements EstadoJogador {
     @Override
     public void processarTurno(Jogador jogador) {
     }
+
+    @Override
+    public boolean isEmDivida() {
+        return true;
+    }
 }

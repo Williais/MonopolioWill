@@ -26,4 +26,9 @@ public class EstadoFalido implements EstadoJogador {
     @Override
     public void processarTurno(Jogador jogador) {
     }
+
+    @Override
+    public boolean isFalido() {
+        return true;
+    }
 }

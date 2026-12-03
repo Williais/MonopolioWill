@@ -8,4 +8,12 @@ public interface EstadoJogador {
     boolean podeNegociar();
     String getNomeEstado();
     void processarTurno(Jogador jogador);
+
+    default boolean isFalido() {
+        return false;
+    }
+
+    default boolean isEmDivida() {
+        return false;
+    }
 }

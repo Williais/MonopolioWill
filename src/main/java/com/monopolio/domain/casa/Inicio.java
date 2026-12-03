@@ -15,6 +15,10 @@ public class Inicio extends Casa {
         return recompensaVolta;
     }
 
+    public double getRecompensaAoPassar() {
+        return recompensaVolta;
+    }
+
     @Override
     public void aoParar(Jogador jogador, Partida partida) {
         partida.notificar("INICIO", jogador.getNome() + " parou na casa " + getNome() + ".");

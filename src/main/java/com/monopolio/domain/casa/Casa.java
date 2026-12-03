@@ -14,5 +14,9 @@ public abstract class Casa {
         return nome;
     }
 
+    public double getRecompensaAoPassar() {
+        return 0;
+    }
+
     public abstract void aoParar(Jogador jogador, Partida partida);
 }

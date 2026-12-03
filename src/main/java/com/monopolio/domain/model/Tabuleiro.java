@@ -27,10 +27,6 @@ public class Tabuleiro {
     }
 
     public double getRecompensaInicio() {
-        Casa primeira = casas.get(0);
-        if (primeira instanceof Inicio inicio) {
-            return inicio.getRecompensaVolta();
-        }
-        return 0;
+        return casas.get(0).getRecompensaAoPassar();
     }
 }
